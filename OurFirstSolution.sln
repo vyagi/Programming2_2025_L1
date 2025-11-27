@@ -17,6 +17,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatabaseTutorial", "Databas
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankApplication", "BankApplication\BankApplication.csproj", "{191FE8EE-3A92-4C12-BC42-7CCEF7C47B45}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Geometry", "Geometry\Geometry.csproj", "{77D61198-F40B-4998-9A15-060E7F971272}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -51,6 +53,10 @@ Global
 		{191FE8EE-3A92-4C12-BC42-7CCEF7C47B45}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{191FE8EE-3A92-4C12-BC42-7CCEF7C47B45}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{191FE8EE-3A92-4C12-BC42-7CCEF7C47B45}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77D61198-F40B-4998-9A15-060E7F971272}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77D61198-F40B-4998-9A15-060E7F971272}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77D61198-F40B-4998-9A15-060E7F971272}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77D61198-F40B-4998-9A15-060E7F971272}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

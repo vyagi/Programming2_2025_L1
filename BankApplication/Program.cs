@@ -1,19 +1,22 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
-var account1 = new DebitAccount();
-account1.Deposit(100);
-Console.WriteLine(account1.Withdraw(40));
-Console.WriteLine(account1.Withdraw(40));
-Console.WriteLine(account1.Withdraw(40));
-Console.WriteLine(account1.Withdraw(40));
-Console.WriteLine(account1.Withdraw(40));
-Console.WriteLine(account1.Withdraw(40));
+﻿//var bankAccount1 = new BankAccount();
+//bankAccount1.Deposit(100);
+
+//var bankAccount2 = new DebitAccount();
+//bankAccount2.Deposit(100);
+
+//List<BankAccount> myAccounts = [bankAccount1, bankAccount2];
+
+//foreach (var account in myAccounts)
+//{
+//    Console.WriteLine(account.Withdraw(200));
+//}
+
 
 public class DebitAccount : BankAccount
 {
     private static readonly decimal _debitLimit = 100;
 
-    public decimal Withdraw(decimal amount)
+    public override decimal Withdraw(decimal amount)
     {
         if (amount <= 0)
             throw new InvalidOperationException("Amount must be positive");
@@ -29,18 +32,18 @@ public class DebitAccount : BankAccount
     }
 }
 
-public class BankAccount
+public abstract class BankAccount
 {
     protected decimal _balance;
 
-    public void Deposit(decimal amount)
+    public virtual void Deposit(decimal amount)
     {
         if (amount <= 0)
             throw new InvalidOperationException("Amount must be positive");
         _balance += amount;
     }
 
-    public decimal Withdraw(decimal amount)
+    public virtual decimal Withdraw(decimal amount)
     {
         if (amount <= 0)
             throw new InvalidOperationException("Amount must be positive");
