@@ -15,6 +15,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinqTutorial", "LinqTutoria
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatabaseTutorial", "DatabaseTutorial\DatabaseTutorial.csproj", "{0242AB09-145D-47AA-BA3E-45EF733CB8A7}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankApplication", "BankApplication\BankApplication.csproj", "{191FE8EE-3A92-4C12-BC42-7CCEF7C47B45}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -45,6 +47,10 @@ Global
 		{0242AB09-145D-47AA-BA3E-45EF733CB8A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{0242AB09-145D-47AA-BA3E-45EF733CB8A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{0242AB09-145D-47AA-BA3E-45EF733CB8A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{191FE8EE-3A92-4C12-BC42-7CCEF7C47B45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{191FE8EE-3A92-4C12-BC42-7CCEF7C47B45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{191FE8EE-3A92-4C12-BC42-7CCEF7C47B45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{191FE8EE-3A92-4C12-BC42-7CCEF7C47B45}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
